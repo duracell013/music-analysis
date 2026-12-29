@@ -11,7 +11,7 @@ jobs:
       - name: Export encrypted secret
         env:
           SECRET: ${{ secrets.YTM_BROWSER_JSON }} 
-          TEMP_PASS: ${{ SECRETS.TEMP_PASS }} 
+          TEMP_PASS: ${{ secrets.TEMP_PASS }} 
         run: |
-          printf '%s' "$SECRET" | openssl enc -aes-256-cbc -pbkdf2 -base64 -A -pass pass:
+          printf '%s' "$SECRET" | openssl enc -aes-256-cbc -pbkdf2 -base64 -A -pass env:TEMP_PASS
           echo "" 
