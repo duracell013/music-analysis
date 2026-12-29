@@ -307,7 +307,7 @@
 {"id": "faylGGK-wAQ", "title": "FAST LAND", "artist": "Moderat", "album": "MORE D4TA", "duration_seconds": 220, "is_available": true, "category_id": "idm_glitch_experimental_electronics"}
 {"id": "eMrCUvSqdZk", "title": "Fairytale Lies", "artist": "Geju", "album": "Sad Elements", "duration_seconds": 528, "is_available": true, "category_id": "organic_house_folktronica"}
 {"id": "Nwkmk8-Slvg", "title": "Wonteeda", "artist": "Le Motel, Bryte", "album": "Sue​ñ​os", "duration_seconds": 202, "is_available": true, "category_id": "global_bass_organic_downtempo"}
-{"id": "g8E7Ucyz9IM", "title": "Love Talk Bad", "artist": "Le Motel & Logan_olm", "album": "Sue​ñ​os", "duration_seconds": 202, "is_available": true, "category_id": "global_bass_organic_downtempo"}
+{"id": "g8E7Ucyz9IM", "title": "Love Talk Bad", "artist": "Le Motel & Logan_olm", "album": "Sue​ñ​os", "duration_seconds": 202, "is_available": true, "category_id": "deep_dubstep_140_uk_bass", "manual_override": true}
 {"id": "Htk83uTBff8", "title": "theme 002", "artist": "Jaimie Branch", "album": "FLY or DIE LIVE", "duration_seconds": 257, "is_available": true, "category_id": "contemporary_uk_jazz_fusion"}
 {"id": "zauk8hZDpos", "title": "Cruising", "artist": "Tony Allen", "album": "The Source", "duration_seconds": 362, "is_available": true, "category_id": "afrobeat_highlife_afro_jazz"}
 {"id": "RwX9hyM3Ksg", "title": "theme 001", "artist": "Jaimie Branch", "album": "FLY or DIE LIVE", "duration_seconds": 282, "is_available": true, "category_id": "contemporary_uk_jazz_fusion"}
@@ -407,7 +407,7 @@
 {"id": "9fvNi6OmAbU", "title": "Niv", "artist": "Geju", "album": "Niv (Remixes)", "duration_seconds": 409, "is_available": true, "category_id": "global_bass_organic_downtempo"}
 {"id": "888HVoAgVss", "title": "(a)passionata", "artist": "DAÏDA", "album": "La passion du cri (Kyrielle)", "duration_seconds": 332, "is_available": true, "category_id": "contemporary_uk_jazz_fusion"}
 {"id": "8PudqAyJB4U", "title": "Ashes", "artist": "Le Motel", "album": "Transiro", "duration_seconds": 197, "is_available": true, "category_id": "idm_glitch_experimental_electronics"}
-{"id": "g8E7Ucyz9IM", "title": "Love Talk Bad", "artist": "Le Motel & Logan_olm", "album": "Sue​ñ​os", "duration_seconds": 202, "is_available": true, "category_id": "deep_dubstep_140_uk_bass"}
+{"id": "g8E7Ucyz9IM", "title": "Love Talk Bad", "artist": "Le Motel & Logan_olm", "album": "Sue​ñ​os", "duration_seconds": 202, "is_available": true, "category_id": "global_bass_organic_downtempo", "manual_override": true}
 {"id": "BwIkZmSlsrY", "title": "Carry Us Home", "artist": "Soccer96", "album": "Dopamine", "duration_seconds": 172, "is_available": true, "category_id": "contemporary_uk_jazz_fusion"}
 {"id": "7zDpNB39-LI", "title": "Rutten", "artist": "Skream", "album": "Skream! (Expanded Edition)", "duration_seconds": 392, "is_available": true, "category_id": "deep_dubstep_140_uk_bass"}
 {"id": "1SHW0QKox84", "title": "Soopertrack", "artist": "Extrawelt", "album": "Soopertrack", "duration_seconds": 480, "is_available": true, "category_id": "minimal_techno_microhouse"}
