@@ -305,7 +305,7 @@
 {"id": "faylGGK-wAQ", "title": "FAST LAND", "artist": "Moderat", "album": "MORE D4TA", "duration_seconds": 220, "is_available": true, "category_id": "idm_glitch_experimental_electronics", "liked": true}
 {"id": "eMrCUvSqdZk", "title": "Fairytale Lies", "artist": "Geju", "album": "Sad Elements", "duration_seconds": 528, "is_available": true, "category_id": "organic_house_folktronica", "liked": true}
 {"id": "Nwkmk8-Slvg", "title": "Wonteeda", "artist": "Le Motel, Bryte", "album": "Sue​ñ​os", "duration_seconds": 202, "is_available": true, "category_id": "global_bass_organic_downtempo", "liked": true}
-{"id": "g8E7Ucyz9IM", "title": "Love Talk Bad", "artist": "Le Motel & Logan_olm", "album": "Sue​ñ​os", "duration_seconds": 202, "is_available": true, "category_id": "deep_dubstep_140_uk_bass", "manual_override": true, "liked": true}
+{"id": "g8E7Ucyz9IM", "title": "Love Talk Bad", "artist": "Le Motel & Logan_olm", "album": "Sue​ñ​os", "duration_seconds": 202, "is_available": true, "category_id": "global_bass_organic_downtempo", "manual_override": true, "liked": true}
 {"id": "Htk83uTBff8", "title": "theme 002", "artist": "Jaimie Branch", "album": "FLY or DIE LIVE", "duration_seconds": 257, "is_available": true, "category_id": "contemporary_uk_jazz_fusion", "liked": true}
 {"id": "zauk8hZDpos", "title": "Cruising", "artist": "Tony Allen", "album": "The Source", "duration_seconds": 362, "is_available": true, "category_id": "afrobeat_highlife_afro_jazz", "liked": true}
 {"id": "RwX9hyM3Ksg", "title": "theme 001", "artist": "Jaimie Branch", "album": "FLY or DIE LIVE", "duration_seconds": 282, "is_available": true, "category_id": "contemporary_uk_jazz_fusion", "liked": true}
@@ -1504,22 +1504,22 @@
 {"id": "ui-9YQzeTA8", "title": "Amami (feat. Minami Kizuki)", "artist": "Yussef Dayes", "album": "Amami", "category_id": "contemporary_uk_jazz_fusion", "liked": true}
 {"id": "Xpe0jYBTgEI", "title": "Emerald (The Antidote)", "artist": "DjRUM", "album": "Plead With Me", "category_id": "idm_glitch_experimental_electronics", "liked": true}
 {"id": "fFU3VEimqe0", "title": "Rumble", "artist": "Skrillex - Topic", "album": null, "category_id": "deep_dubstep_140_uk_bass", "liked": true}
-{"id": "_6GwWNw2IGc", "title": "Move (feat. Anthony Jackson & Simon Phillips)", "artist": "Hiromi", "album": "Move", "category_id": null, "liked": true}
-{"id": "9djj18ZI-vs", "title": "1980 (feat. Dave Harrington & Gaye Su Akyol)", "artist": "Oceanvs Orientalis", "album": "1980", "category_id": null, "liked": true}
-{"id": "c1-O7F73HsY", "title": "Crescent (City Swamp Dub)", "artist": "Total Refreshment Centre, Jake Long", "album": "Transmissions From Total Refreshment Centre", "category_id": null, "liked": true}
-{"id": "nu7vqoZ1y8w", "title": "ADMSDP", "artist": "DJ Python", "album": "Mas Amable", "category_id": null, "liked": true}
-{"id": "g8E7Ucyz9IM", "title": "Love Talk Bad", "artist": "Le Motel, Logan_olm", "album": "Sue​ñ​os", "category_id": null, "liked": true}
-{"id": "qoRsrUrIUJE", "title": "Forgive Me If I Bleed (feat. David August)", "artist": "Maynaro", "album": "Times", "category_id": null, "liked": true}
-{"id": "flv9bKxCUug", "title": "Maggot Brain (2026 Remastered)", "artist": "Funkadelic", "album": "Maggot Brain (2026 Remastered)", "category_id": null, "liked": true}
-{"id": "sIfUCPiM0VQ", "title": "Mystery and Illusions", "artist": "Shai Maestro, Philip Dizack, Jorge Roeder, Ofri Nehemya", "album": "Human", "category_id": null, "liked": true}
-{"id": "oUlZFQXyXB0", "title": "Changes (James Blake Harmonimix)", "artist": "Mala, James Blake", "album": "Changes (James Blake Harmonimix)", "category_id": null, "liked": true}
-{"id": "savAUX6qR1g", "title": "Mud", "artist": "Nicolas Jaar", "album": "Cenizas", "category_id": null, "liked": true}
-{"id": "OG-0X35GJ7k", "title": "Who Loves The Sun", "artist": "Joke, Nu", "album": "Bar 25: Greatest Hits", "category_id": null, "liked": true}
-{"id": "9T6KVLa8lhc", "title": "around (Solomun vox mix)", "artist": "Noir, Haze", "album": "Via Notte, Vol.2 (Unmixed)", "category_id": null, "liked": true}
-{"id": "YT2uNdzMt6w", "title": "Rymden-The Odyssey", "artist": "RYMDEN, Bugge Wesseltoft, Magnus Öström, Dan Berglund", "album": "Reflections and Odysseys", "category_id": null, "liked": true}
-{"id": "bVC52rpZVrU", "title": "Closing Credits", "artist": "The Comet Is Coming", "album": "Exploding In Slow Motion: The Complete Channel The Spirits Recordings 2013-2017CE", "category_id": null, "liked": true}
-{"id": "SRe_bxVumWU", "title": "Hommage (feat. David August)", "artist": "Maynaro", "album": "Times", "category_id": null, "liked": true}
-{"id": "aNTiZKScxEQ", "title": "What Does Your Soul Look Like (Pt.1)", "artist": "DJ Shadow", "album": "The Man From Mo’ Wax (Original Motion Picture Soundtrack)", "category_id": null, "liked": true}
-{"id": "RxaMqdeuOHw", "title": "Velvet (feat. David August)", "artist": "Maynaro", "album": "Times", "category_id": null, "liked": true}
-{"id": "aFKqATKD60s", "title": "Until We Shine (feat. David August)", "artist": "Maynaro", "album": "Times", "category_id": null, "liked": true}
-{"id": "N2zxwzcrY8U", "title": "Blossom (feat. David August)", "artist": "Maynaro", "album": "Times", "category_id": null, "liked": true}
+{"id": "_6GwWNw2IGc", "title": "Move (feat. Anthony Jackson & Simon Phillips)", "artist": "Hiromi", "album": "Move", "category_id": "contemporary_uk_jazz_fusion", "liked": true, "manual_override": true}
+{"id": "9djj18ZI-vs", "title": "1980 (feat. Dave Harrington & Gaye Su Akyol)", "artist": "Oceanvs Orientalis", "album": "1980", "category_id": "global_bass_organic_downtempo", "liked": true, "manual_override": true}
+{"id": "c1-O7F73HsY", "title": "Crescent (City Swamp Dub)", "artist": "Total Refreshment Centre, Jake Long", "album": "Transmissions From Total Refreshment Centre", "category_id": "contemporary_uk_jazz_fusion", "liked": true, "manual_override": true}
+{"id": "nu7vqoZ1y8w", "title": "ADMSDP", "artist": "DJ Python", "album": "Mas Amable", "category_id": "minimal_techno_microhouse", "liked": true, "manual_override": true}
+{"id": "g8E7Ucyz9IM", "title": "Love Talk Bad", "artist": "Le Motel, Logan_olm", "album": "Sue​ñ​os", "category_id": "global_bass_organic_downtempo", "liked": true, "manual_override": true}
+{"id": "qoRsrUrIUJE", "title": "Forgive Me If I Bleed (feat. David August)", "artist": "Maynaro", "album": "Times", "category_id": "organic_house_folktronica", "liked": true}
+{"id": "flv9bKxCUug", "title": "Maggot Brain (2026 Remastered)", "artist": "Funkadelic", "album": "Maggot Brain (2026 Remastered)", "category_id": "modal_avant_garde_classic_jazz", "liked": true}
+{"id": "sIfUCPiM0VQ", "title": "Mystery and Illusions", "artist": "Shai Maestro, Philip Dizack, Jorge Roeder, Ofri Nehemya", "album": "Human", "category_id": "modal_avant_garde_classic_jazz", "liked": true, "manual_override": true}
+{"id": "oUlZFQXyXB0", "title": "Changes (James Blake Harmonimix)", "artist": "Mala, James Blake", "album": "Changes (James Blake Harmonimix)", "category_id": "deep_dubstep_140_uk_bass", "liked": true, "manual_override": true}
+{"id": "6G6llzQNXRI", "title": "Mud", "artist": "Nicolas Jaar", "album": "Cenizas", "category_id": "idm_glitch_experimental_electronics", "liked": true}
+{"id": "OG-0X35GJ7k", "title": "Who Loves The Sun", "artist": "Joke, Nu", "album": "Bar 25: Greatest Hits", "category_id": "organic_house_folktronica", "liked": true}
+{"id": "9T6KVLa8lhc", "title": "around (Solomun vox mix)", "artist": "Noir, Haze", "album": "Via Notte, Vol.2 (Unmixed)", "category_id": "minimal_techno_microhouse", "liked": true}
+{"id": "YT2uNdzMt6w", "title": "Rymden-The Odyssey", "artist": "RYMDEN, Bugge Wesseltoft, Magnus Öström, Dan Berglund", "album": "Reflections and Odysseys", "category_id": "contemporary_uk_jazz_fusion", "liked": true, "manual_override": true}
+{"id": "bVC52rpZVrU", "title": "Closing Credits", "artist": "The Comet Is Coming", "album": "Exploding In Slow Motion: The Complete Channel The Spirits Recordings 2013-2017CE", "category_id": "contemporary_uk_jazz_fusion", "liked": true}
+{"id": "SRe_bxVumWU", "title": "Hommage (feat. David August)", "artist": "Maynaro", "album": "Times", "category_id": "organic_house_folktronica", "liked": true}
+{"id": "aNTiZKScxEQ", "title": "What Does Your Soul Look Like (Pt.1)", "artist": "DJ Shadow", "album": "The Man From Mo’ Wax (Original Motion Picture Soundtrack)", "category_id": "us_hiphop_abstract_rap", "liked": true}
+{"id": "RxaMqdeuOHw", "title": "Velvet (feat. David August)", "artist": "Maynaro", "album": "Times", "category_id": "organic_house_folktronica", "liked": true}
+{"id": "aFKqATKD60s", "title": "Until We Shine (feat. David August)", "artist": "Maynaro", "album": "Times", "category_id": "organic_house_folktronica", "liked": true}
+{"id": "N2zxwzcrY8U", "title": "Blossom (feat. David August)", "artist": "Maynaro", "album": "Times", "category_id": "organic_house_folktronica", "liked": true}
