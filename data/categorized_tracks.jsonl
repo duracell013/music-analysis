@@ -185,7 +185,7 @@
 {"id": "9W8Ei3ZUsEA", "title": "Loved", "artist": "Four Tet", "album": "Loved", "duration_seconds": 244, "is_available": true, "category_id": "organic_house_folktronica", "liked": true}
 {"id": "4gKworxzpOE", "title": "Blood On My Hands (feat. Unknown T)", "artist": "Ghetts", "album": "On Purpose, With Purpose", "duration_seconds": 230, "is_available": true, "category_id": "grime_uk_drill_british_rap", "liked": true}
 {"id": "f50cJq2OOtE", "title": "Laps (feat. Moonchild Sanelly)", "artist": "Ghetts", "album": "On Purpose, With Purpose", "duration_seconds": 231, "is_available": true, "category_id": "grime_uk_drill_british_rap", "liked": true}
-{"id": "_6GwWNw2IGc", "title": "ムーヴ - Move (feat. Anthony Jackson & Simon Phillips)", "artist": "Hiromi", "album": "Move", "duration_seconds": 515, "is_available": true, "category_id": "contemporary_uk_jazz_fusion", "liked": true}
+{"id": "_6GwWNw2IGc", "title": "Move (feat. Anthony Jackson & Simon Phillips)", "artist": "Hiromi", "album": "Move", "category_id": "contemporary_uk_jazz_fusion", "liked": true, "manual_override": true}
 {"id": "T_8Daarfi2o", "title": "Where Do We Come From? (feat. Ghetts)", "artist": "D Double E", "album": "Where Do We Come from?", "duration_seconds": 196, "is_available": true, "category_id": "grime_uk_drill_british_rap", "liked": true}
 {"id": "m8bCgLIVU-E", "title": "Never Been", "artist": "Dub Phizix, Fox", "album": "Never Been", "duration_seconds": 368, "is_available": true, "category_id": "deep_dubstep_140_uk_bass", "liked": true}
 {"id": "lEZqYT_Uhxg", "title": "Jump Up Quickly", "artist": "Mungo's Hi Fi, Soom T", "album": "Listening Bug EP", "duration_seconds": 239, "is_available": true, "category_id": "roots_reggae_dub_system", "liked": true}
@@ -202,7 +202,7 @@
 {"id": "QRDdn5yjGCw", "title": "Princess Diana", "artist": "Ice Spice", "album": "Like..?", "duration_seconds": 155, "is_available": true, "category_id": "us_hiphop_abstract_rap", "liked": true}
 {"id": "HCFazwwJEJM", "title": "Ebony Eye", "artist": "Yves Tumor", "album": "Praise A Lord Who Chews But Which Does Not Consume; (Or Simply, Hot Between Worlds)", "duration_seconds": 197, "is_available": true, "category_id": "art_pop_folk_singer_songwriter", "liked": true}
 {"id": "taUNd810xDo", "title": "Revenge of the Wankers (feat. Scarlett De La Torre)", "artist": "Oceanvs Orientalis, Ilhan Ersahin", "album": "Kindisch Stories Presented by Bedouin", "duration_seconds": 545, "is_available": true, "category_id": "global_bass_organic_downtempo", "liked": true}
-{"id": "9djj18ZI-vs", "title": "1980", "artist": "Ilhan Ersahin, Oceanvs Orientalis", "album": "1980", "duration_seconds": 298, "is_available": true, "category_id": "global_bass_organic_downtempo", "liked": true}
+{"id": "9djj18ZI-vs", "title": "1980 (feat. Dave Harrington & Gaye Su Akyol)", "artist": "Oceanvs Orientalis", "album": "1980", "category_id": "global_bass_organic_downtempo", "liked": true, "manual_override": true}
 {"id": "X_0hwmxE7YY", "title": "Tantric", "artist": "Chief Adjuah", "album": "Stretch Music", "duration_seconds": 265, "is_available": true, "category_id": "contemporary_uk_jazz_fusion", "liked": true}
 {"id": "GoE9bIn5Ffg", "title": "Shook", "artist": "P Money", "album": "Money Over Everyone 3", "duration_seconds": 191, "is_available": true, "category_id": "grime_uk_drill_british_rap", "liked": true}
 {"id": "Pamu0OHI6MI", "title": "Eagle Cry", "artist": "Flowdan", "album": "Guilty As Charged", "duration_seconds": 191, "is_available": true, "category_id": "grime_uk_drill_british_rap", "liked": true}
@@ -580,7 +580,7 @@
 {"id": "YKAMgGqvezk", "title": "Born In The Manor (feat. Shabaka)", "artist": "Melt Yourself Down", "album": "Born In The Manor", "duration_seconds": 224, "is_available": true, "category_id": "contemporary_uk_jazz_fusion", "liked": true}
 {"id": "L_49DYp1UCo", "title": "It's up to Me [Instrumental] (feat. K LaDawn & Joe Armon-Jones)", "artist": "Chaos In The CBD, Lee Pearson Jr Collective", "album": "Chaos In The CBD & Friends", "duration_seconds": 370, "is_available": true, "category_id": "contemporary_uk_jazz_fusion", "liked": true}
 {"id": "FaMcALP9sjw", "title": "Eidolon", "artist": "John Tejada", "album": "Year of the Living Dead", "duration_seconds": 299, "is_available": true, "category_id": "minimal_techno_microhouse", "liked": true}
-{"id": "sIfUCPiM0VQ", "title": "Mystery and Illusions", "artist": "Shai Maestro, Philip Dizack, Jorge Roeder, and Ofri Nehemya", "album": "Human", "duration_seconds": 513, "is_available": true, "category_id": "modal_avant_garde_classic_jazz", "liked": true}
+{"id": "sIfUCPiM0VQ", "title": "Mystery and Illusions", "artist": "Shai Maestro, Philip Dizack, Jorge Roeder, Ofri Nehemya", "album": "Human", "category_id": "modal_avant_garde_classic_jazz", "liked": true, "manual_override": true}
 {"id": "_rzFX-AtUbg", "title": "Something You Will Never Forget", "artist": "William Onyeabor", "album": "World Psychedelic Classics 5: Who Is William Onyeabor?", "duration_seconds": 608, "is_available": true, "category_id": "afrobeat_highlife_afro_jazz", "liked": true}
 {"id": "9cFvwNKOX7s", "title": "Orderliness, Godliness, Discipline And Dignity", "artist": "African Head Charge", "album": "Songs Of Praise", "duration_seconds": 201, "is_available": true, "category_id": "roots_reggae_dub_system", "liked": true}
 {"id": "pUngXe-KIPA", "title": "Imminent", "artist": "The Comet Is Coming, Joshua Idehen", "album": "Imminent", "duration_seconds": 390, "is_available": true, "category_id": "contemporary_uk_jazz_fusion", "liked": true}
@@ -915,7 +915,7 @@
 {"id": "lZKvX3zJiW4", "title": "Wanderlust", "artist": "Lawrence Hart, Casually Here", "album": "Wanderlust", "duration_seconds": 338, "is_available": true, "category_id": "organic_house_folktronica", "liked": true}
 {"id": "LB-_DpsbHUA", "title": "Not With Standing", "artist": "Get The Blessing", "album": "Bristopia", "duration_seconds": 193, "is_available": true, "category_id": "contemporary_uk_jazz_fusion", "liked": true}
 {"id": "-bQhQ59TTtM", "title": "Toes", "artist": "Glass Animals", "album": "ZABA", "duration_seconds": 255, "is_available": true, "category_id": "art_pop_folk_singer_songwriter", "liked": true}
-{"id": "YT2uNdzMt6w", "title": "Rymden-The Odyssey", "artist": "RYMDEN, Bugge Wesseltoft, Dan Berglund, Magnus Öström", "album": "Reflections and Odysseys", "duration_seconds": 364, "is_available": true, "category_id": "contemporary_uk_jazz_fusion", "liked": true}
+{"id": "YT2uNdzMt6w", "title": "Rymden-The Odyssey", "artist": "RYMDEN, Bugge Wesseltoft, Magnus Öström, Dan Berglund", "album": "Reflections and Odysseys", "category_id": "contemporary_uk_jazz_fusion", "liked": true, "manual_override": true}
 {"id": "AqdmPSSBJdw", "title": "When You're Watching Me", "artist": "Krankbrother", "album": "When You're Watching Me", "duration_seconds": 566, "is_available": true, "category_id": "minimal_techno_microhouse", "liked": true}
 {"id": "mdGgvHYlGAQ", "title": "Before (feat. Elena Pinderhughes)", "artist": "Christian Scott aTunde Adjuah", "album": "Ancestral Recall", "duration_seconds": 384, "is_available": true, "category_id": "contemporary_uk_jazz_fusion", "liked": true}
 {"id": "YFNOhBSAX5s", "title": "Corduroy", "artist": "James Holden", "album": "The Idiots Are Winning", "duration_seconds": 380, "is_available": true, "category_id": "idm_glitch_experimental_electronics", "liked": true}
@@ -1436,8 +1436,6 @@
 {"id": "NoFB1lOWDow", "title": "Golden Arrow", "artist": "DARKSIDE", "album": "Psychic", "duration_seconds": 681, "is_available": true, "category_id": "organic_house_folktronica", "liked": true}
 {"id": "lRFxbwpIsmA", "title": "The Splendour", "artist": "Pantha Du Prince", "album": "Black Noise", "duration_seconds": 360, "is_available": true, "category_id": "minimal_techno_microhouse", "liked": true}
 {"id": "Ierjoq7EuSk", "title": "Aerial", "artist": "Four Tet", "album": "Beautiful Rewind", "duration_seconds": 357, "is_available": true, "category_id": "idm_glitch_experimental_electronics", "liked": true}
-{"id": "ImKE9RDMC7A", "title": "startup tune", "artist": "nuphory, Pizza Hotline", "album": "ditherdream1", "category_id": "idm_glitch_experimental_electronics", "liked": true}
-{"id": "VSA0ODSFsro", "title": "New Heights (Visions of Aisha Malik)", "artist": "Kamaal Williams, Darkhouse Family", "album": "New Heights / Snitches Brew", "category_id": "contemporary_uk_jazz_fusion", "liked": true}
 {"id": "ZTFlwp_C6ls", "title": "Patch Bae", "artist": "Sir Spyro", "album": "2ND SQ", "category_id": "grime_uk_drill_british_rap", "liked": true}
 {"id": "uJPbbqQR9zo", "title": "Militant Don (Vocal)", "artist": "Mala, Magugu", "album": "Militant Don", "category_id": "deep_dubstep_140_uk_bass", "liked": true}
 {"id": "Laf9fMRe1EQ", "title": "Rattlesnake", "artist": "Glass Beams", "album": "Mirage", "category_id": "global_bass_organic_downtempo", "liked": true}
@@ -1456,7 +1454,6 @@
 {"id": "gnLDMHciGew", "title": "Hatara", "artist": "Atrice", "album": "DJ-Kicks: Djrum", "category_id": "industrial_techno_darkwave", "liked": true}
 {"id": "YS3lNgwY9xQ", "title": "Dee Dee Sharp Gamble - Nobody Can Take Your Place (Yoruba Soul Mix)", "artist": "Dr. Vino", "album": null, "category_id": "organic_house_folktronica", "liked": true}
 {"id": "MyfdEqgA6ww", "title": "Check It", "artist": "Skream", "album": "Skream! (Expanded Edition)", "category_id": "deep_dubstep_140_uk_bass", "liked": true}
-{"id": "1aukkx-Lses", "title": "Ties Unwind (NOiSEMAKER dub Mix)", "artist": "Boostive, Racquel Jones, Divina", "album": "Ties Unwind (NOiSEMAKER dub Mix)", "category_id": "roots_reggae_dub_system", "liked": true}
 {"id": "ZqByecXlHVc", "title": "Adaboura", "artist": "Future Roots", "album": "Mangala", "category_id": "afrobeat_highlife_afro_jazz", "liked": true}
 {"id": "l4m8jxoIo48", "title": "Haha", "artist": "Robocobra Quartet", "album": "Haha", "category_id": "contemporary_uk_jazz_fusion", "liked": true}
 {"id": "LcA850vKuJU", "title": "Doldrums, Doldrums, Eviler Than the Devil", "artist": "Yoo Doo Right", "album": "Sofort, Si Fort", "category_id": "post_rock_math_rock_alternative", "liked": true}
@@ -1472,27 +1469,18 @@
 {"id": "cwW979VWs0Q", "title": "Induction", "artist": "Djrum", "album": "Forgetting EP", "category_id": "idm_glitch_experimental_electronics", "liked": true}
 {"id": "ui-9YQzeTA8", "title": "Amami (feat. Minami Kizuki)", "artist": "Yussef Dayes", "album": "Amami", "category_id": "contemporary_uk_jazz_fusion", "liked": true}
 {"id": "Xpe0jYBTgEI", "title": "Emerald (The Antidote)", "artist": "DjRUM", "album": "Plead With Me", "category_id": "idm_glitch_experimental_electronics", "liked": true}
-{"id": "fFU3VEimqe0", "title": "Rumble", "artist": "Skrillex - Topic", "album": null, "category_id": "deep_dubstep_140_uk_bass", "liked": true}
-{"id": "_6GwWNw2IGc", "title": "Move (feat. Anthony Jackson & Simon Phillips)", "artist": "Hiromi", "album": "Move", "category_id": "contemporary_uk_jazz_fusion", "liked": true, "manual_override": true}
-{"id": "9djj18ZI-vs", "title": "1980 (feat. Dave Harrington & Gaye Su Akyol)", "artist": "Oceanvs Orientalis", "album": "1980", "category_id": "global_bass_organic_downtempo", "liked": true, "manual_override": true}
-{"id": "c1-O7F73HsY", "title": "Crescent (City Swamp Dub)", "artist": "Total Refreshment Centre, Jake Long", "album": "Transmissions From Total Refreshment Centre", "category_id": "contemporary_uk_jazz_fusion", "liked": true, "manual_override": true}
 {"id": "nu7vqoZ1y8w", "title": "ADMSDP", "artist": "DJ Python", "album": "Mas Amable", "category_id": "minimal_techno_microhouse", "liked": true, "manual_override": true}
-{"id": "g8E7Ucyz9IM", "title": "Love Talk Bad", "artist": "Le Motel, Logan_olm", "album": "Sue​ñ​os", "category_id": "global_bass_organic_downtempo", "liked": true, "manual_override": true}
 {"id": "qoRsrUrIUJE", "title": "Forgive Me If I Bleed (feat. David August)", "artist": "Maynaro", "album": "Times", "category_id": "organic_house_folktronica", "liked": true}
 {"id": "flv9bKxCUug", "title": "Maggot Brain (2026 Remastered)", "artist": "Funkadelic", "album": "Maggot Brain (2026 Remastered)", "category_id": "modal_avant_garde_classic_jazz", "liked": true}
-{"id": "sIfUCPiM0VQ", "title": "Mystery and Illusions", "artist": "Shai Maestro, Philip Dizack, Jorge Roeder, Ofri Nehemya", "album": "Human", "category_id": "modal_avant_garde_classic_jazz", "liked": true, "manual_override": true}
-{"id": "oUlZFQXyXB0", "title": "Changes (James Blake Harmonimix)", "artist": "Mala, James Blake", "album": "Changes (James Blake Harmonimix)", "category_id": "deep_dubstep_140_uk_bass", "liked": true, "manual_override": true}
 {"id": "6G6llzQNXRI", "title": "Mud", "artist": "Nicolas Jaar", "album": "Cenizas", "category_id": "idm_glitch_experimental_electronics", "liked": true}
 {"id": "OG-0X35GJ7k", "title": "Who Loves The Sun", "artist": "Joke, Nu", "album": "Bar 25: Greatest Hits", "category_id": "organic_house_folktronica", "liked": true}
 {"id": "9T6KVLa8lhc", "title": "around (Solomun vox mix)", "artist": "Noir, Haze", "album": "Via Notte, Vol.2 (Unmixed)", "category_id": "minimal_techno_microhouse", "liked": true}
-{"id": "YT2uNdzMt6w", "title": "Rymden-The Odyssey", "artist": "RYMDEN, Bugge Wesseltoft, Magnus Öström, Dan Berglund", "album": "Reflections and Odysseys", "category_id": "contemporary_uk_jazz_fusion", "liked": true, "manual_override": true}
 {"id": "bVC52rpZVrU", "title": "Closing Credits", "artist": "The Comet Is Coming", "album": "Exploding In Slow Motion: The Complete Channel The Spirits Recordings 2013-2017CE", "category_id": "contemporary_uk_jazz_fusion", "liked": true}
 {"id": "SRe_bxVumWU", "title": "Hommage (feat. David August)", "artist": "Maynaro", "album": "Times", "category_id": "organic_house_folktronica", "liked": true}
 {"id": "aNTiZKScxEQ", "title": "What Does Your Soul Look Like (Pt.1)", "artist": "DJ Shadow", "album": "The Man From Mo’ Wax (Original Motion Picture Soundtrack)", "category_id": "us_hiphop_abstract_rap", "liked": true}
 {"id": "RxaMqdeuOHw", "title": "Velvet (feat. David August)", "artist": "Maynaro", "album": "Times", "category_id": "organic_house_folktronica", "liked": true}
 {"id": "aFKqATKD60s", "title": "Until We Shine (feat. David August)", "artist": "Maynaro", "album": "Times", "category_id": "organic_house_folktronica", "liked": true}
 {"id": "N2zxwzcrY8U", "title": "Blossom (feat. David August)", "artist": "Maynaro", "album": "Times", "category_id": "organic_house_folktronica", "liked": true}
-{"id": "JjNcukPxxds", "title": "The man with the red face", "artist": "Laurent Garnier", "album": "Unreasonable Behaviour", "category_id": "minimal_techno_microhouse", "liked": true}
 {"id": "Q1zHiOSlsAI", "title": "Memory Of A Free Festival", "artist": "David Bowie", "album": "Space Oddity", "category_id": "art_pop_folk_singer_songwriter", "liked": true}
 {"id": "byaXQT6EJz8", "title": "In Memory of Samir Awad", "artist": "Sons Of Kemet", "album": "Lest We Forget What We Came Here to Do", "category_id": "contemporary_uk_jazz_fusion", "liked": true}
 {"id": "UVXL7xdA8Bo", "title": "Les Bourgeois", "artist": "Jacques Brel", "album": "Jacques Brel", "category_id": "chanson_francaise_french_pop", "liked": true}
